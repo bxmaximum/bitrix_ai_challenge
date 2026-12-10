@@ -1,12 +1,17 @@
 # Метаданные одного прогона: submissions/<app>/<model>/run.yaml
 # Заполняется скиллом /grade из репозитория грейдера по ответам автора.
 
-app: ""              # claude-code | cursor | codex | opencode | ...
-model_snapshot: ""   # точная версия модели, не «Sonnet» (напр. claude-sonnet-5-20260114)
+wave: 2              # номер волны челленджа (1 — 2 среза, 2 — 3 среза с DevOps)
+app: ""              # claude-code | cursor | codex | opencode | antigravity | ...
+model_snapshot: ""   # точная версия модели, не «Sonnet» (напр. gpt-6-2-sol-ultra)
 run_date: ""         # YYYY-MM-DD, день итерации 1
 bitrix_kernel: ""    # версия main-модуля стенда
 task_version: ""     # git-хэш TASK.md на момент прогона
 skills_version: ""   # коммит bxmaximum/bitrix-framework-skills (скиллы + AGENTS.md)
+dev_os: ""           # ОС VPS #1 BitrixEnv (напр. CentOS Stream 9)
+dev_os_docker: ""    # ОС VPS #2 Docker (напр. Ubuntu 26.04)
+dev_domain_bitrixenv: ""  # sslip.io-домен VPS #1 (BitrixEnv 9)
+dev_domain_docker: ""     # sslip.io-домен VPS #2 (bitrix-tools/env-docker)
 iterations: 0        # 1 = сделано с первого прогона; >10 — в рейтинг не публикуется
 duration_min: 0      # чистое время работы агента, все итерации
 tokens_in: 0
