@@ -4,14 +4,26 @@
 
 Топ-10 на [главной](../README.md#результаты). Здесь — все опубликованные прогоны. Разбор каждого прогона с баллами по критериям и скриншотами — на сайте: [bxmax.ru/bitrix-ai/challenge](https://bxmax.ru/bitrix-ai/challenge).
 
-## Тир A · ≥ 85
+## Волна 2 · Визуал + Бэкенд + DevOps (`(В · Б · D)^(1/3)`)
+
+### Тир B · 70–84
+
+| Связка | Визуал | Бэкенд | DevOps | Balanced | Итерации | Время, мин | Токены in/out | Расход | Вердикт | Разбор на сайте |
+| --- | ---: | ---: | ---: | ---: | ---: | ---: | --- | --- | --- | --- |
+| Antigravity · Gemini 4 Neon High | 77.0 | 79.5 | 91.0 | 82.3 | 1 | 43 | 1 585 789 / 276 421 | 49% 5ч · Pro ($20) | [verdict](../submissions/antigravity/gemini-4-neon-high/verdict.md) | [bxmax.ru](https://bxmax.ru/bitrix-ai/challenge/antigravity-gemini-4-neon-high) |
+
+---
+
+## Волна 1 · Визуал + Бэкенд (`√(В · Б)`)
+
+### Тир A · ≥ 85
 
 | Связка | Визуал | Бэкенд | Balanced | Итерации | Время, мин | Токены in/out | Расход | Вердикт | Разбор на сайте |
 | --- | ---: | ---: | ---: | ---: | ---: | --- | --- | --- | --- |
 | Claude Code · Claude Opus 5.5 High | 88.5 | 90.5 | 89.5 | 1 | 48 | 496 / 256 380 | 60% 5ч · Pro ($20) | [verdict](../submissions/claude-code/claude-opus-5-5-high/verdict.md) | [bxmax.ru](https://bxmax.ru/bitrix-ai/challenge/claude-code-claude-opus-5-5-high) |
 | Claude Code · Claude Sonnet 5.5 High | 85.0 | 85.5 | 85.2 | 1 | 36 | 300 / 2 600 | 56% 5ч · Pro ($20) | [verdict](../submissions/claude-code/claude-sonnet-5-5-high/verdict.md) | [bxmax.ru](https://bxmax.ru/bitrix-ai/challenge/claude-code-claude-sonnet-5-5-high) |
 
-## Тир B · 70–84
+### Тир B · 70–84
 
 | Связка | Визуал | Бэкенд | Balanced | Итерации | Время, мин | Токены in/out | Расход | Вердикт | Разбор на сайте |
 | --- | ---: | ---: | ---: | ---: | ---: | --- | --- | --- | --- |
@@ -19,7 +31,7 @@
 | Claude Code · Claude Opus 5 High | 79.5 | 85.0 | 82.2 | 1 | 90 | 1 256 / 546 681 | 14% 5ч · Max 5x ($100) | [verdict](../submissions/claude-code/claude-opus-5-high/verdict.md) | [bxmax.ru](https://bxmax.ru/bitrix-ai/challenge/claude-code-claude-opus-5-high) |
 | Cursor · Grok 4.6 High | 65.5 | 78.5 | 71.7 | 1 | 45 | 628 233 / 146 077 | 2% мес. · Pro ($20) | [verdict](../submissions/cursor/grok-4-6-high/verdict.md) | [bxmax.ru](https://bxmax.ru/bitrix-ai/challenge/cursor-grok-4-6-high) |
 
-## Тир C · 50–69
+### Тир C · 50–69
 
 | Связка | Визуал | Бэкенд | Balanced | Итерации | Время, мин | Токены in/out | Расход | Вердикт | Разбор на сайте |
 | --- | ---: | ---: | ---: | ---: | ---: | --- | --- | --- | --- |

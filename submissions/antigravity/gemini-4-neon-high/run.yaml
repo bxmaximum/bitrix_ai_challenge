@@ -1,0 +1,22 @@
+wave: 2
+app: "antigravity"
+model_snapshot: "Gemini 4 Neon High"
+run_date: "2026-12-08"
+bitrix_kernel: "26.1200.0"
+task_version: "98f198c"
+skills_version: "c2b5b48"
+dev_os: "CentOS Stream 9"
+dev_os_docker: "Ubuntu 26.04"
+dev_domain_bitrixenv: "antigravity-gemini-4-neon-high-bxenv.62-113-96-124.sslip.io"
+dev_domain_docker: "antigravity-gemini-4-neon-high-docker.5-35-84-237.sslip.io"
+iterations: 1
+duration_min: 43
+tokens_in: 1585789
+tokens_out: 276421
+cache_read: 22458746
+cache_write: 0
+cost_kind: "limit_5h"
+cost_value: 49
+cost_plan: "Pro ($20)"
+published: true
+note: ""
