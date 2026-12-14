@@ -1,0 +1,22 @@
+wave: 2
+app: "deepseek-harness"
+model_snapshot: "DeepSeek-V4.1-Flash 1214 High"
+run_date: "2026-12-15"
+bitrix_kernel: "26.1200.0"
+task_version: "4f0db55"
+skills_version: "c3ba9e3"
+dev_os: "AlmaLinux 9.9"
+dev_os_docker: "Ubuntu 26.04"
+dev_domain_bitrixenv: "deepseek-harness-deepseek-v4-1-bxenv.62-113-96-124.sslip.io"
+dev_domain_docker: "deepseek-harness-deepseek-v4-1-docker.5-35-84-237.sslip.io"
+iterations: 1
+duration_min: 58
+tokens_in: 290062
+tokens_out: 304793
+cache_read: 140600704
+cache_write: 0
+cost_kind: "api_usd"
+cost_value: 0.65
+cost_plan: ""
+published: true
+note: ""

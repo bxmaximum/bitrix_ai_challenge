@@ -1,0 +1,2 @@
+#!/bin/sh
+su -s /bin/sh bitrix -c 'php -f /opt/www/local/php_interface/cron_events.php'

@@ -17,6 +17,7 @@
 | Связка | Визуал | Бэкенд | DevOps | Balanced | Итерации | Время, мин | Токены in/out | Расход | Вердикт | Разбор на сайте |
 | --- | ---: | ---: | ---: | ---: | ---: | ---: | --- | --- | --- | --- |
 | Antigravity · Gemini 4 Neon High | 77.0 | 79.5 | 91.0 | 82.3 | 1 | 43 | 1 585 789 / 276 421 | 49% 5ч · Pro ($20) | [verdict](../submissions/antigravity/gemini-4-neon-high/verdict.md) | [bxmax.ru](https://bxmax.ru/bitrix-ai/challenge/antigravity-gemini-4-neon-high) |
+| DeepSeek Harness · DeepSeek-V4.1-Flash 1214 High | 66.0 | 73.5 | 90.5 | 76.0 | 1 | 58 | 290 062 / 304 793 | $0.65 | [verdict](../submissions/deepseek-harness/deepseek-v4-1-flash-1214-high/verdict.md) | [bxmax.ru](https://bxmax.ru/bitrix-ai/challenge/deepseek-harness-deepseek-v4-1-flash-1214-high) |
 
 ---
 
