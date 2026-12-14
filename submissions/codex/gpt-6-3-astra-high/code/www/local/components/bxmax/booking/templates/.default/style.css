@@ -1,0 +1,27 @@
+.reservation{display:grid;grid-template-columns:1.6fr 1fr;column-gap:6vw;row-gap:22px;margin-top:30px;border-top:2px solid;padding:24px 0}
+.choices{display:grid;grid-template-columns:1fr 1fr;grid-column:1/-1;gap:16px}
+.reservation label{display:block;margin-bottom:7px}
+.reservation input:not([type=checkbox]),.reservation select{background:white;border:1px solid #787878;padding:13px 10px;font-size:16px;color:#111;width:100%;min-width:0}
+.reservation div{min-width:0}
+.week{display:flex;align-items:center;justify-content:space-between;margin-bottom:14px}
+.week strong{font-size:20px;letter-spacing:-.04em}
+.week button{font-size:27px;width:42px;height:44px}
+.days,.hours{display:grid;grid-template-columns:repeat(7,1fr);gap:6px}
+.days button{padding:10px 0;white-space:pre-line}
+.hours{grid-template-columns:repeat(5,1fr)}
+.hours [role=option],.days button{border:1px solid #b0b0b0;text-align:center;transition:background-color .2s,color .2s}
+.hours [role=option]{padding:12px 0;cursor:pointer}
+.hours [aria-disabled=true]{background:#eee;color:#656565;text-decoration:line-through;cursor:default}
+.hours [aria-selected=true],.days [aria-pressed=true],.hours [aria-disabled=false]:hover,.days button:hover:enabled{background:#111;color:white;border-color:#111}
+#hint,.feedback{padding:16px 0}
+#hint{font-size:14px}
+.reservation .agree{display:flex;gap:10px;align-items:start;font-size:14px;margin:18px 0}
+.reservation input[type=checkbox]{accent-color:black;flex:none;width:20px;height:20px;margin:0}
+.personal .solid{width:100%}
+.personal label[for=phone]{margin-top:14px}
+.feedback{grid-column:1/-1;color:#971420}
+.feedback:empty{display:none}
+.confirmed{padding:40px 0}
+.confirmed p{margin:18px 0;white-space:pre-line;font-size:20px}
+.confirmed button{margin-left:18px}
+@media(max-width:820px){.reservation{grid-template-columns:1fr}.choices{grid-template-columns:1fr}.hours,.days{gap:4px;font-size:14px}.week strong{font-size:17px}.personal{margin-bottom:18px}}

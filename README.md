@@ -30,6 +30,12 @@
 
 Разбивка по тирам Balanced `(Визуал · Бэкенд · DevOps)^(1/3)`: **A** ≥ 85 · **B** 70–84 · **C** 50–69 · **D** < 50. Полная таблица — [results/leaderboard.md](results/leaderboard.md).
 
+#### Тир A
+
+| Связка | Визуал | Бэкенд | DevOps | Balanced | Итерации | Время | Расход | Вердикт | Разбор на сайте |
+| --- | ---: | ---: | ---: | ---: | ---: | ---: | --- | --- | --- |
+| Codex · GPT-6.3 Astra High | 83.0 | 81.0 | 98.0 | **87.0** | 1 | 34 мин | 88% 5ч · Pro ($20) | [verdict](submissions/codex/gpt-6-3-astra-high/verdict.md) | [bxmax.ru](https://bxmax.ru/bitrix-ai/challenge/codex-gpt-6-3-astra-high) |
+
 #### Тир B
 
 | Связка | Визуал | Бэкенд | DevOps | Balanced | Итерации | Время | Расход | Вердикт | Разбор на сайте |

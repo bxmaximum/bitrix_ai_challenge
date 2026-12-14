@@ -1,0 +1,22 @@
+wave: 2
+app: "codex"
+model_snapshot: "GPT-6.3 Astra High"
+run_date: "2026-12-14"
+bitrix_kernel: "26.1200.0"
+task_version: "4f0db55"
+skills_version: "c3ba9e3"
+dev_os: "AlmaLinux 9.9"
+dev_os_docker: "Ubuntu 26.04"
+dev_domain_bitrixenv: "codex-gpt-6-3-astra-high-bxenv.62-113-96-124.sslip.io"
+dev_domain_docker: "codex-gpt-6-3-astra-high-docker.5-35-84-237.sslip.io"
+iterations: 1
+duration_min: 34
+tokens_in: 382203
+tokens_out: 68506
+cache_read: 42320928
+cache_write: 0
+cost_kind: "limit_5h"
+cost_value: 88
+cost_plan: "Pro ($20)"
+published: true
+note: ""

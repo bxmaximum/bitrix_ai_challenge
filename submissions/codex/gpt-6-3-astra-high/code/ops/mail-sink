@@ -1,0 +1,5 @@
+#!/bin/sh
+set -eu
+umask 077
+bytes=$(wc -c)
+printf '%s accepted bytes=%s\n' "$(date -u +%FT%TZ)" "$bytes" >> "$(dirname "$0")/accepted.log"
